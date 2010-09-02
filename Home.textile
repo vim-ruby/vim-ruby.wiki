@@ -1,1 +1,1 @@
-Explanation url from README ( http://www.rubygarden.org/Ruby/page/show/VimRubySupport ) file isn't working anymore, maybe it's time to get this content in here for example ?
+[[VimRubySupport]]
