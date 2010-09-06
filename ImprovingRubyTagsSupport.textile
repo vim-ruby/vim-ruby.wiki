@@ -1,6 +1,3 @@
-
-h2. Improving Ruby Tags Support
-
 Exuberant ctags out of the box doesn't do a number of useful things:
 
 - It doesn't deal with:
