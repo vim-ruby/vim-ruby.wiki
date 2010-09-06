@@ -1,1 +1,2 @@
-[[VimRubySupport]]
+* [[VimRubySupport]]
+* [[ImprovingRubyTagsSupport]]
