@@ -104,6 +104,8 @@ filetype plugin on    " Enable filetype-specific plugins
 </code>
 </pre>
 
+<code>filetype plugin indent on</code> can replace the filetype statements above (see <code>:h :filetype-overview</code>) - felixhummel
+
 h2. Verifying Installation
 
 You should verify that your installation of vim-ruby is correct.
