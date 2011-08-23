@@ -9,7 +9,7 @@ If you install Vim 7.x, the following Ruby support is enabled out of the box:
     * *compiler plugins* for running Ruby, eRuby, Test::Unit and RSpec files
     * IntelliSense-like *autocompletion* (when compiled with the Ruby interface) 
 
-These files are maintained by MarkGuzman, TimHammerquist, DougKearns, GavinSinclair, TimPope and NikolaiWeibull
+These files are maintained by @segfault, @djk, @tpope, @AndrewRadev, and @now.
 
 The purpose of this article is to describe what these features are, how they work, and how you can add other Ruby features. The target readership is those who use Ruby and Vim, but are not sure how to get the most out of the combination.
 
