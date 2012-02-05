@@ -61,7 +61,17 @@ The compiler plugins contain instructions which allow Vim to run the specified s
     * the eruby compiler will run the specified eRuby file with eruby
     * the rubyunit compiler will run the specified Test::Unit file with testrb
 
-_TODO: explain how to use these plugins_
+To set a compiler, you can put the following line in your own ftplugin extension (for example, @~/.vim/ftplugin/ruby_custom.vim@):
+
+<pre>
+compiler ruby
+</pre>
+
+If you prefer to set it from your @.vimrc@, you can use this instead:
+
+<pre>
+autocmd FileType ruby compiler ruby
+</pre>
 
 h3. Omni Completion Functions
 
