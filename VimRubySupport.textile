@@ -266,7 +266,7 @@ imap <<-    <<-QUOTE<CR><Tab><CR>QUOTE<Esc>-A
 
 previous link don't works anymore, so here is the code:
 
-<pre>
+<pre><code>
 if !exists( "*RubyEndToken" )
 
   function RubyEndToken()
@@ -289,7 +289,7 @@ if !exists( "*RubyEndToken" )
 endif
 
 imap <buffer> <CR> <C-R>=RubyEndToken()<CR>
-</pre>
+</code></pre>
 
 h2. Postscript
 
