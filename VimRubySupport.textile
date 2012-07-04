@@ -78,7 +78,9 @@ h3. Omni Completion Functions
 
 The omni completion function (autoload/rubycomplete.vim) file offers context sensitive ("IntelliSense-like":http://en.wikipedia.org/wiki/IntelliSense) completion similar to that available in irb.
 
-_NOTE: This functionality is new for Vim 7 and requires a version of Vim compiled with the Ruby interface - see @:help ruby@_
+_NOTE: This functionality is new for Vim 7 and requires a version of Vim compiled with the Ruby interface - see @:help ruby@_ 
+
+**IMPORTANT: There is a bug in the Ruby interface for Vim 7.3 on Windows that can cause Vim to crash.  This was fixed in version 7.3.088.**
 
 To activate the completion menu type @CTRL-XCTRL-O@ while in insert mode.
 
