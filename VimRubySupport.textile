@@ -82,7 +82,7 @@ _NOTE: This functionality is new for Vim 7 and requires a version of Vim compile
 
 **IMPORTANT: There is a bug in the Ruby interface for Vim 7.3 on Windows that can cause Vim to crash.  This was fixed in version 7.3.088.**
 
-To activate the completion menu type @CTRL-XCTRL-O@ while in insert mode.
+To activate the completion menu type @CTRL-X CTRL-O@ while in insert mode.
 
 See @:help ft-ruby-omni@ and @:help i_CTRL-X_CTRL-O@ for more details.
 
@@ -146,7 +146,7 @@ A simple way to do this in Vim 7, which will test that the syntax, filetype, ind
       The fragment should be highlighted and automatically indented as you type.
 
 
-   3. Add the 'dot' operator after the string and while in insert mode type @CTRL-XCTRL-O@:
+   3. Add the 'dot' operator after the string and while in insert mode type @CTRL-X CTRL-O@:
 
 <pre>
 <code>
