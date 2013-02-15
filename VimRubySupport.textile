@@ -204,7 +204,7 @@ This saves typing and enables me to keep the program balanced. Of course it appl
 
 I will provide all the details of my personal Vim/Ruby configuration in an appendix in the near future. (Well, that hasn't happened because I haven't actually written any significant Ruby code for a while.)
 
-Maybe it will be useful to adopt the 2 spaces indend Ruby rule. In case use this
+Maybe it will be useful to adopt the 2 spaces indent Ruby rule. In case use this
 
 <pre>
 <code>
