@@ -156,8 +156,7 @@ A simple way to do this in Vim 7, which will test that the syntax, filetype, ind
       A list of string methods should be offered in a pop-up window. You can navigate this list with @CTRL-N@ and @CTRL-P@ and use @CTRL-Y@ to accept a match.
       NOTE: this step assumes you have Vim compiled with the Ruby interface (the output of @:help version@ should include +ruby)
 
-
-   4. Happy hacking!
+4. Happy hacking!
 
 h2. Customising
 
