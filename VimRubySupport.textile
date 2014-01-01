@@ -132,10 +132,10 @@ You should verify that your installation of vim-ruby is correct.
 
 A simple way to do this in Vim 7, which will test that the syntax, filetype, indent and omni completion scripts are working properly, is to:
 
-   1. Open a new Ruby source file. This file should have either a filename extension of '.rb' or the appropriate shebang line (eg. @#!/usr/bin/ruby@)
+1. Open a new Ruby source file. This file should have either a filename extension of '.rb' or the appropriate shebang line (eg. @#!/usr/bin/ruby@)
 
 
-   2. Edit the buffer and insert the string:
+2. Edit the buffer and insert the string:
 <pre>
 <code>
       1.upto(5) do |i|
@@ -146,7 +146,7 @@ A simple way to do this in Vim 7, which will test that the syntax, filetype, ind
       The fragment should be highlighted and automatically indented as you type.
 
 
-   3. Add the 'dot' operator after the string and while in insert mode type @CTRL-X CTRL-O@:
+3. Add the 'dot' operator after the string and while in insert mode type @CTRL-X CTRL-O@:
 
 <pre>
 <code>
