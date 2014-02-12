@@ -108,7 +108,7 @@ Bundle 'vim-ruby/vim-ruby'
 
 h3. Manually
 
-Download and extract an archive, and run @bin/vim-ruby-install.rb@ to copy the relevant files to @~/.vim@.
+Download an archive and extract the relevant files to @~/.vim@ (or @$HOME/vimfiles@ on Windows).
 
 h2. Enabling Ruby Extensions
 
