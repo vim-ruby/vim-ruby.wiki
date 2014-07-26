@@ -103,7 +103,7 @@ h3. With Vundle
 Install Vundle, then add the following to your vimrc:
 
 <pre>
-Bundle 'vim-ruby/vim-ruby'
+Plugin 'vim-ruby/vim-ruby'
 </pre>
 
 h3. Manually
