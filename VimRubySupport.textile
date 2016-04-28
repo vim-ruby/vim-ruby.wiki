@@ -321,5 +321,3 @@ Exuberant ctags does support Ruby (see bottom of page for more), but I doubt it 
 h2. External Pages on using Vim for Ruby development
 
     * Another entire page with many excellent suggestions is at: "How To Use Vim With Rails":http://rails.vim.tpope.net/.
-
-    * Another take on folding is available here: "SimpleFold Plugin":http://eigenclass.org/hiki/simplefold
