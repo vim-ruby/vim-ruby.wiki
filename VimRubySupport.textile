@@ -292,6 +292,11 @@ endif
 imap <buffer> <CR> <C-R>=RubyEndToken()<CR>
 </code></pre>
 
+-- github.com/thinhlvv
+<code> imap <S-CR>    <CR><CR>end<Esc>-cc </code> didn't work with me on iTerm2. 
+I fixed with : Open iTerm2 preferences -> profile -> keys -> add more key + -> press Shift Enter in field Keyboard Shortcut -> Action: Send Text with "vim" Special Char -> Copy \n\nend\x1B-cc
+
+
 h2. Postscript
 
 For more information
