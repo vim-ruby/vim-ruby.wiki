@@ -1,6 +1,6 @@
 h2. Introduction
 
-_NOTE: The latest version of these runtime files for Vim can be found packaged together as part of the the "Vim-Ruby Configuration Files project":http://vim-ruby.rubyforge.org_
+_NOTE: The latest version of these runtime files for Vim can be found packaged together as part of the "Vim-Ruby Configuration Files project":http://vim-ruby.rubyforge.org_
 
 If you install Vim 7.x, the following Ruby support is enabled out of the box:
 
