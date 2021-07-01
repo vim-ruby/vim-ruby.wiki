@@ -1,7 +1,5 @@
 h2. Introduction
 
-_NOTE: The latest version of these runtime files for Vim can be found packaged together as part of the "Vim-Ruby Configuration Files project":http://vim-ruby.rubyforge.org_
-
 If you install Vim 7.x, the following Ruby support is enabled out of the box:
 
     * *syntax highlighting* for Ruby and eRuby
@@ -322,7 +320,3 @@ Exuberant ctags does support Ruby (see bottom of page for more), but I doubt it 
 [Gnu Global] [Irish mirror] may help with this, though it doesn't support Ruby at the time of writing (04-APR-2003). It does support vim though.
 
     What about [taglist] ? It works wonders for me (except the fact that it only does the current file) SimonVandemoortele
-
-h2. External Pages on using Vim for Ruby development
-
-    * Another entire page with many excellent suggestions is at: "How To Use Vim With Rails":http://rails.vim.tpope.net/.
